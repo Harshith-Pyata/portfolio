@@ -88,7 +88,7 @@ export default function Hero() {
               <div className="hero-stat-label">CGPA</div>
             </div>
             <div className="hero-stat">
-              <div className="hero-stat-value">400+</div>
+              <div className="hero-stat-value">500+</div>
               <div className="hero-stat-label">Problems Solved</div>
             </div>
             <div className="hero-stat">
