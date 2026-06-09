@@ -99,20 +99,23 @@ export default function Hero() {
         </div>
 
         {/* Animated geometric rings with profile image */}
-        <div className="hero-decoration" style={{ position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-          <img 
-            src="/hero-profile.jpg" 
-            alt="Harshith Pyata" 
-            style={{ 
-              position: 'absolute', 
-              width: '200px', 
-              height: '200px', 
-              borderRadius: '50%', 
-              objectFit: 'cover', 
+        <div className="hero-decoration">
+          <img
+            src="/hero-profile.jpg"
+            alt="Harshith Pyata"
+            style={{
+              position: 'absolute',
+              top: '50%',
+              left: '50%',
+              transform: 'translate(-50%, -50%)',
+              width: '200px',
+              height: '200px',
+              borderRadius: '50%',
+              objectFit: 'cover',
               zIndex: 10,
-              border: '2px solid rgba(167, 139, 250, 0.5)',
-              boxShadow: '0 0 20px rgba(167, 139, 250, 0.2)'
-            }} 
+              border: '3px solid rgba(167, 139, 250, 0.6)',
+              boxShadow: '0 0 30px rgba(167, 139, 250, 0.35), 0 0 60px rgba(167, 139, 250, 0.15)'
+            }}
           />
           <div className="hero-ring">
             <div className="hero-ring-dot" />
